@@ -1,8 +1,8 @@
 # Análisis de la rotación de personal en una empresa: ¿Por qué se van los empleados?
 
-[![Abrir en Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](URL_STREAMLIT)
+[![Abrir en Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://tarea4-rotacion-personal.streamlit.app/)
 
-**Dashboard publicado:** URL_STREAMLIT
+**Dashboard publicado:** https://tarea4-rotacion-personal.streamlit.app/
 
 ## Descripción del proyecto
 
